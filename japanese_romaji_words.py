@@ -3501,4 +3501,11 @@ JAPANESE_ROMAJI_WORDS = {
     "Universal",
     "Xay",
     "Yuderon",
+    "Album",
+    "Ghidorah",
+    "Golgotha",
+    "Kami",
+    "Mothra",
+    "Numbers",
+    "Rodan",
 }
